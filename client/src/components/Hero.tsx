@@ -49,7 +49,7 @@ export default function Hero() {
             <i className="fab fa-linkedin"></i>
           </a>
           <a
-            href="https://github.com/alaa-flutter"
+            href="https://github.com/Alaa-Al-Googa"
             target="_blank"
             rel="noopener noreferrer"
             className="text-text-muted hover:text-accent-gold text-2xl transition-colors duration-300"

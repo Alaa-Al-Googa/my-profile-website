@@ -46,7 +46,7 @@ export default function About() {
                 LinkedIn
               </a>
               <a
-                href="https://github.com/alaa-flutter"
+                href="https://github.com/Alaa-Al-Googa"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center px-6 py-3 border-2 border-accent-gold text-accent-gold rounded-full font-semibold hover:bg-accent-gold hover:text-primary-dark transition-all duration-300"

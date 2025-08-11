@@ -6,7 +6,7 @@ export default function Projects() {
       description: "Browse and purchase books online with advanced search, wishlist functionality, and secure payment integration.",
       image: "https://images.unsplash.com/photo-1481627834876-b7833e8f5570?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400",
       tags: ["Flutter", "Firebase", "Payment"],
-      github: "https://github.com/alaa-flutter/book-store-app",
+      github: "https://github.com/Alaa-Al-Googa/book-store-app",
       demo: "https://book-store-app-demo.com",
     },
     {
@@ -15,7 +15,7 @@ export default function Projects() {
       description: "Real-time weather forecast with geolocation, detailed metrics, and beautiful weather animations.",
       image: "https://images.unsplash.com/photo-1504608524841-42fe6f032b4b?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400",
       tags: ["Flutter", "API", "GPS"],
-      github: "https://github.com/alaa-flutter/weather-app",
+      github: "https://github.com/Alaa-Al-Googa/weather-app",
       demo: "https://weather-app-demo.com",
     },
     {
@@ -24,7 +24,7 @@ export default function Projects() {
       description: "Latest news from multiple categories with bookmark feature, offline reading, and push notifications.",
       image: "https://images.unsplash.com/photo-1504711434969-e33886168f5c?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400",
       tags: ["Flutter", "News API", "Offline"],
-      github: "https://github.com/alaa-flutter/news-app",
+      github: "https://github.com/Alaa-Al-Googa/news-app",
       demo: "https://news-app-demo.com",
     },
     {
@@ -33,7 +33,7 @@ export default function Projects() {
       description: "Live forex data, interactive charts, trading insights, and portfolio management for currency traders.",
       image: "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400",
       tags: ["Flutter", "Charts", "Real-time"],
-      github: "https://github.com/alaa-flutter/forex-tracker",
+      github: "https://github.com/Alaa-Al-Googa/forex-tracker",
       demo: "https://forex-tracker-demo.com",
     },
     {
@@ -42,7 +42,7 @@ export default function Projects() {
       description: "Browse restaurants, order meals with real-time tracking, payment integration, and delivery notifications.",
       image: "https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400",
       tags: ["Flutter", "GPS", "Payment"],
-      github: "https://github.com/alaa-flutter/food-delivery-app",
+      github: "https://github.com/Alaa-Al-Googa/food-delivery-app",
       demo: "https://food-delivery-demo.com",
     },
     {
@@ -51,7 +51,7 @@ export default function Projects() {
       description: "Online shopping platform with cart management, secure payments, order tracking, and customer reviews.",
       image: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=400",
       tags: ["Flutter", "Cart", "Payment"],
-      github: "https://github.com/alaa-flutter/ecommerce-app",
+      github: "https://github.com/Alaa-Al-Googa/ecommerce-app",
       demo: "https://ecommerce-app-demo.com",
     },
   ];
@@ -126,7 +126,7 @@ export default function Projects() {
 
         <div className="text-center mt-12">
           <a
-            href="https://github.com/alaa-flutter"
+            href="https://github.com/Alaa-Al-Googa"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center px-8 py-3 border-2 border-accent-gold text-accent-gold rounded-full font-semibold hover:bg-accent-gold hover:text-primary-dark transition-all duration-300"
