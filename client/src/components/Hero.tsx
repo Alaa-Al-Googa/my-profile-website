@@ -15,7 +15,7 @@ export default function Hero() {
       <div className="absolute inset-0 bg-gradient-to-br from-primary-dark via-secondary-dark to-primary-dark opacity-90"></div>
       <div className="relative z-10 text-center px-4 sm:px-6 lg:px-8 animate-fade-in">
         <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold mb-6">
-          Hi, I'm <span className="gradient-text">Alaa</span>
+          Hi, I'm <span className="gradient-text">Alaa Al Quqa</span>
         </h1>
         <p className="text-xl sm:text-2xl text-text-muted mb-8 typing-animation max-w-4xl">
           Flutter Developer | Mobile Apps Specialist

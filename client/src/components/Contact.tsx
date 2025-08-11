@@ -103,7 +103,7 @@ export default function Contact() {
                   <div>
                     <span className="text-text-muted text-sm">Location</span>
                     <p className="text-white font-medium" data-testid="text-location">
-                      Available for Remote Work
+                      Palestine, Gaza
                     </p>
                   </div>
                 </div>
