@@ -115,7 +115,7 @@ export default function Contact() {
               <h4 className="text-lg font-semibold mb-4 text-white">Follow Me</h4>
               <div className="flex space-x-4">
                 <a
-                  href="https://linkedin.com/in/alaa-flutter"
+                  href="https://www.linkedin.com/in/alaaalquqa/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-12 h-12 bg-secondary-dark rounded-full flex items-center justify-center text-accent-gold hover:bg-accent-gold hover:text-primary-dark transition-all duration-300"

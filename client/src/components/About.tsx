@@ -36,7 +36,7 @@ export default function About() {
 
             <div className="flex flex-wrap gap-4">
               <a
-                href="https://linkedin.com/in/alaa-flutter"
+                href="https://www.linkedin.com/in/alaaalquqa/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center px-6 py-3 bg-accent-gold text-primary-dark rounded-full font-semibold hover:bg-yellow-500 transition-all duration-300"

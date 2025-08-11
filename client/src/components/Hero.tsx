@@ -40,7 +40,7 @@ export default function Hero() {
         {/* Social Links */}
         <div className="flex justify-center space-x-6">
           <a
-            href="https://linkedin.com/in/alaa-flutter"
+            href="https://www.linkedin.com/in/alaaalquqa/"
             target="_blank"
             rel="noopener noreferrer"
             className="text-text-muted hover:text-accent-gold text-2xl transition-colors duration-300"
