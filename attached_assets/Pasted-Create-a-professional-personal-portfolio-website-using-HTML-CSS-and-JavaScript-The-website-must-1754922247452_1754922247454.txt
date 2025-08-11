@@ -1,0 +1,53 @@
+Create a professional personal portfolio website using HTML, CSS, and JavaScript.  
+The website must be fully responsive and optimized for all devices.  
+The portfolio should showcase my work as a professional Flutter Developer.
+
+Requirements:
+
+1. **Header**
+   - My name: "Alaa"
+   - Subtitle: "Flutter Developer | Mobile Apps Specialist"
+   - Navigation menu: About, Skills, Projects, Contact
+   - Modern design with a dark theme and a primary accent color (gold or blue).
+
+2. **About Me Section**
+   - Profile picture or developer-themed illustration
+   - Short bio:
+     "I am Alaa, a professional Flutter developer pursuing a Master's degree in Computer Science and Engineering, holding a Bachelor's degree in Applied Information Technology. I have strong expertise in developing high-quality mobile applications for iOS and Android using Flutter, integrating APIs, and implementing AI-powered solutions. I have delivered projects in various domains, including e-commerce, finance, news, and utility applications."
+   - Call-to-action buttons: LinkedIn, GitHub, Email, Download CV.
+
+3. **Skills Section**
+   - Showcase key skills with icons or progress bars:
+     Flutter, Dart, REST APIs, Firebase, Provider, Bloc, AI Integration, Payment Gateway Integration, UX/UI Design.
+
+4. **Projects Section**
+   - Display 6 professional projects in card/grid format with:
+     - Project screenshot
+     - Project title
+     - Short description
+     - Link to GitHub or app store page.
+   - Example projects:
+     - **Book Store App** – Browse and purchase books online
+     - **Weather App** – Real-time weather forecast with geolocation
+     - **News App** – Latest news from multiple categories
+     - **Forex Tracker App** – Live forex data, charts, and trading insights
+     - **Food Delivery App** – Browse restaurants and order meals
+     - **E-Commerce App** – Online shopping platform with cart and payment system
+
+5. **Achievements Section** *(optional)*
+   - Certifications and courses: Google Flutter Certification, Udemy, Coursera.
+   - Hackathon participation or awards.
+
+6. **Contact Section**
+   - Contact form: Name, Email, Message
+   - Display email and phone number
+   - Social media quick links.
+
+7. **Footer**
+   - Copyright text: "© 2025 Alaa. All Rights Reserved."
+   - Social media icons.
+
+Design Guidelines:
+- Use Google Fonts (Poppins or Roboto).
+- Clean, modern layout with smooth animations and scroll effects.
+- Consistent dark theme with accent highlights.
