@@ -133,7 +133,7 @@ export default function Contact() {
                   <i className="fab fa-github text-xl"></i>
                 </a>
                 <a
-                  href="https://twitter.com/alaa_flutter"
+                  href="https://twitter.com/alaa_quqa2000"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-12 h-12 bg-secondary-dark rounded-full flex items-center justify-center text-accent-gold hover:bg-accent-gold hover:text-primary-dark transition-all duration-300"

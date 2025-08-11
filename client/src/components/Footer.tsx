@@ -36,7 +36,7 @@ export default function Footer() {
               <i className="fas fa-envelope text-xl"></i>
             </a>
             <a
-              href="https://twitter.com/alaa_flutter"
+              href="https://twitter.com/alaa_quqa2000"
               target="_blank"
               rel="noopener noreferrer"
               className="text-text-muted hover:text-accent-gold transition-colors duration-300"
