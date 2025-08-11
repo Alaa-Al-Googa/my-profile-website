@@ -58,7 +58,7 @@ export default function Hero() {
             <i className="fab fa-github"></i>
           </a>
           <a
-            href="mailto:alaa.flutter@email.com"
+            href="mailto:alaagooga2000@gmail.com"
             className="text-text-muted hover:text-accent-gold text-2xl transition-colors duration-300"
             data-testid="link-email"
           >

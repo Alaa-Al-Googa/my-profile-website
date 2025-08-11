@@ -20,7 +20,7 @@ export default function About() {
           <div className="space-y-6">
             <h3 className="text-3xl font-bold text-white">Flutter Developer & Mobile Apps Specialist</h3>
             <p className="text-lg text-text-muted leading-relaxed" data-testid="text-bio">
-              I am Alaa, a professional Flutter developer pursuing a Master's degree in Computer Science and Engineering, holding a Bachelor's degree in Applied Information Technology. I have strong expertise in developing high-quality mobile applications for iOS and Android using Flutter, integrating APIs, and implementing AI-powered solutions. I have delivered projects in various domains, including e-commerce, finance, news, and utility applications.
+              I am Alaa Alquqa, a creative and detail-oriented Flutter developer with a BSc in Applied Information Technology from Al-Aqsa University. I specialize in building cross-platform mobile applications with clean architecture, modern UI, and local database integration. I have developed multiple apps including football field booking systems, weather forecast apps, notes management, and real-time news aggregators — all hosted on GitHub. Currently seeking a Master's program to expand my academic and technical horizons.
             </p>
             
             <div className="grid grid-cols-2 gap-4 py-6">

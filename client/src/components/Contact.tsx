@@ -79,7 +79,7 @@ export default function Contact() {
                   <div>
                     <span className="text-text-muted text-sm">Email</span>
                     <p className="text-white font-medium" data-testid="text-email">
-                      alaa.flutter@email.com
+                      alaagooga2000@gmail.com
                     </p>
                   </div>
                 </div>

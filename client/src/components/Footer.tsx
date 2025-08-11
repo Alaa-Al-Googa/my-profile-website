@@ -29,7 +29,7 @@ export default function Footer() {
               <i className="fab fa-github text-xl"></i>
             </a>
             <a
-              href="mailto:alaa.flutter@email.com"
+              href="mailto:alaagooga2000@gmail.com"
               className="text-text-muted hover:text-accent-gold transition-colors duration-300"
               data-testid="footer-email"
             >

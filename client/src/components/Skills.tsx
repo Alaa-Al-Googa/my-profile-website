@@ -1,13 +1,13 @@
 export default function Skills() {
   const skills = [
-    { name: "Flutter", icon: "fas fa-mobile-alt", level: 95, proficiency: "Advanced" },
-    { name: "Dart", icon: "fas fa-code", level: 90, proficiency: "Advanced" },
-    { name: "REST APIs", icon: "fas fa-plug", level: 85, proficiency: "Advanced" },
-    { name: "Firebase", icon: "fas fa-fire", level: 80, proficiency: "Intermediate" },
-    { name: "Provider & Bloc", icon: "fas fa-layer-group", level: 85, proficiency: "Advanced" },
-    { name: "AI Integration", icon: "fas fa-robot", level: 75, proficiency: "Intermediate" },
-    { name: "Payment Gateway", icon: "fas fa-credit-card", level: 80, proficiency: "Intermediate" },
-    { name: "UX/UI Design", icon: "fas fa-palette", level: 78, proficiency: "Intermediate" },
+    { name: "Flutter & Dart", icon: "fas fa-mobile-alt", level: 95, proficiency: "Advanced" },
+    { name: "Firebase Integration", icon: "fas fa-fire", level: 88, proficiency: "Advanced" },
+    { name: "Hive & SQLite", icon: "fas fa-database", level: 85, proficiency: "Advanced" },
+    { name: "REST APIs", icon: "fas fa-plug", level: 90, proficiency: "Advanced" },
+    { name: "State Management (Bloc)", icon: "fas fa-layer-group", level: 85, proficiency: "Advanced" },
+    { name: "MVVM Architecture", icon: "fas fa-sitemap", level: 80, proficiency: "Intermediate" },
+    { name: "UI/UX Design", icon: "fas fa-palette", level: 85, proficiency: "Advanced" },
+    { name: "Git & GitHub", icon: "fab fa-git-alt", level: 90, proficiency: "Advanced" },
   ];
 
   return (
