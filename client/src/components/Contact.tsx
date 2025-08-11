@@ -91,7 +91,7 @@ export default function Contact() {
                   <div>
                     <span className="text-text-muted text-sm">Phone</span>
                     <p className="text-white font-medium" data-testid="text-phone">
-                      +1 (555) 123-4567
+                      +972595398457
                     </p>
                   </div>
                 </div>
