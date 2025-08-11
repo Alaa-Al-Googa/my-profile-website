@@ -10,7 +10,7 @@ export default function About() {
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           <div className="animate-slide-in">
             <img
-              src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=800"
+              src="/attached_assets/عرس_1754922856262.JPG"
               alt="Alaa - Flutter Developer"
               className="rounded-2xl shadow-2xl w-full max-w-md mx-auto hover-lift"
               data-testid="img-profile"
